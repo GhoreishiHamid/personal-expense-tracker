@@ -1,8 +1,11 @@
 # Personal Expense Tracker
 
+
 A lightweight command-line application for tracking personal expenses, built with Python.
 
+
 The application allows users to record daily expenses, organize them by category, review previous entries, delete records, and calculate total spending. Expense data is stored locally in a CSV file, keeping the project simple and easy to run without a database or external dependencies.
+
 
 ## Features
 - Add expenses with an amount, category, and description
@@ -13,6 +16,7 @@ The application allows users to record daily expenses, organize them by category
 - Validate numerical input
 - Store data locally in CSV format
 
+
 ## Project Structure
 personal-expense-tracker/
 ├── data/
@@ -22,20 +26,26 @@ personal-expense-tracker/
 ├── expense.py
 └── main.py
 
+
 ## Requirements
 - Python 3.x
 
+
 No external packages are required.
+
 
 ## Getting Started
 Clone the repository:
 
+
 git clone YOUR_REPOSITORY_URL
 Move into the project directory:
+
 
 cd personal-expense-tracker
 Run the program:
 python main.py
+
 
 ## Usage
 After starting the application, the following menu is displayed:
