@@ -1,6 +1,9 @@
-# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL file
+
 __pycache__/
+
 *.py[codz]
+
 *$py.class
 
 
@@ -9,17 +12,26 @@ __pycache__/
 
 
 # Distribution / packaging
+
 .Python
+
 build/
 
 
 develop-eggs/
+
 dist/
+
 downloads/
+
 eggs/
+
 .eggs/
+
 lib/
+
 lib64/
+
 parts/
 
 
@@ -29,7 +41,9 @@ wheels/
 
 
 share/python-wheels/
+
 *.egg-info/
+
 .installed.cfg
 
 
@@ -43,9 +57,11 @@ MANIFEST
 *.manifest
 *.spec
 
+
 # Installer logs
 pip-log.txt
 pip-delete-this-directory.txt
+
 
 # Unit test / coverage reports
 htmlcov/
@@ -53,6 +69,7 @@ htmlcov/
 .nox/
 .coverage
 .coverage.*
+
 
 .cache
 nosetests.xml
@@ -63,26 +80,33 @@ coverage.xml
 .pytest_cache/
 cover/
 
+
 # Translations
 *.mo
 *.pot
+
 
 # Django stuff:
 *.log
 local_settings.py
 
+
 db.sqlite3
 db.sqlite3-journal
+
 
 # Flask stuff:
 instance/
 .webassets-cache
 
+
 # Scrapy stuff:
 .scrapy
 
+
 # Sphinx documentation
 docs/_build/
+
 
 # PyBuilder
 .pybuilder/
